@@ -7,7 +7,7 @@ from decimal import Decimal, InvalidOperation
 DB_CONFIG = {
     "host": "localhost",
     "user": "root",
-    "password": "vicky@29",  # Change this
+    "password": "vicky@29",
     "database": "restaurant_db"
 }
 
